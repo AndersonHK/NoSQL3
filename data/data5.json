@@ -1,0 +1,281 @@
+[
+  {
+    "genres": [
+      "Comedy",
+      "Western",
+      "Romance"
+    ],
+    "title": "Wild and Woolly"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Destry Rides Again"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Bowery Buckaroos"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "The Paleface"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Musical",
+      "Western"
+    ],
+    "title": "Calamity Jane"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Western"
+    ],
+    "title": "The Sun Shines Bright"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Western"
+    ],
+    "title": "The Sheriff of Fractured Jaw"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "North to Alaska"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Sergeants 3"
+  },
+  {
+    "genres": [
+      "Western",
+      "Comedy"
+    ],
+    "title": "4 for Texas"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Western"
+    ],
+    "title": "McLintock!"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Cat Ballou"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "The Hallelujah Trail"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "The Scalphunters"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "The Cheyenne Social Club"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "History",
+      "Western"
+    ],
+    "title": "Little Big Man"
+  },
+  {
+    "genres": [
+      "Western",
+      "Comedy"
+    ],
+    "title": "My Name Is Nobody"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Western"
+    ],
+    "title": "Oklahoma Crude"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Blazing Saddles"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "A Genius, Two Friends, and an Idiot"
+  },
+  {
+    "genres": [
+      "Western",
+      "Comedy"
+    ],
+    "title": "Hearts of the West"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Buffalo Bill and the Indians, or Sitting Bull's History Lesson"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western",
+      "Drama"
+    ],
+    "title": "The Electric Horseman"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Buddy Goes West"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Rustlers' Rhapsody"
+  },
+  {
+    "genres": [
+      "Action",
+      "Comedy",
+      "Western"
+    ],
+    "title": "Shanghai Express"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Tampopo"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Lucky Luke"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Four Eyes and Six-Guns"
+  },
+  {
+    "genres": [
+      "Action",
+      "Western",
+      "Comedy"
+    ],
+    "title": "Wild Wild West"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Blazing Saddles"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Manitou's Shoe"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Lucky Luke and the Daltons"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Western"
+    ],
+    "title": "Bad Day to Go Fishing"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "Casa de mi Padre"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Western"
+    ],
+    "title": "Good for Nothing"
+  },
+  {
+    "genres": [
+      "Comedy",
+      "Western"
+    ],
+    "title": "A Million Ways to Die in the West"
+  },
+  {
+    "genres": [
+      "Short",
+      "Comedy",
+      "Western"
+    ],
+    "title": "The Gunfighter"
+  }
+]
